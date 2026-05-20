@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Admin - Gebruikers</title>
+  </head>
+  <body>
+    <h1>Admin Panel — Gebruikers</h1>
+
+    <table border="1" cellpadding="8">
+      <tr>
+        <th>Naam</th>
+        <th>Email</th>
+        <th>Rol</th>
+      </tr>
+
+      <% users.forEach((item) => { %>
+      <tr>
+        <td><%= item.name %></td>
+        <td><%= item.email %></td>
+        <td><%= item.role %></td>
+      </tr>
+      <% }) %>
+    </table>
+
+    <p><a href="/dashboard">Terug naar dashboard</a></p>
+  </body>
+</html>

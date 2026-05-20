@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Inloggen</title>
+  </head>
+  <body>
+    <h1>Inloggen</h1>
+
+    <% if (error) { %>
+    <p style="color: red;"><%= error %></p>
+    <% } %>
+
+    <form action="/login" method="post">
+      <label>
+        Email
+        <input type="email" name="email" required />
+      </label>
+      <br /><br />
+
+      <label>
+        Wachtwoord
+        <input type="password" name="password" required minlength="8" />
+      </label>
+      <br /><br />
+
+      <button type="submit">Inloggen</button>
+    </form>
+
+    <p><a href="/">Terug naar home</a></p>
+  </body>
+</html>

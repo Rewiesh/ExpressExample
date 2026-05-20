@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <h1>Welkom, <%= user.name %>!</h1>
+    <p>Email: <%= user.email %></p>
+    <p>Rol: <%= user.role %></p>
+
+    <% if (user.role === 'admin') { %>
+    <p><a href="/admin/users">Gebruikers beheren (admin)</a></p>
+    <% } %>
+
+    <form action="/logout" method="post">
+      <button type="submit">Uitloggen</button>
+    </form>
+
+    <p><a href="/">Terug naar home</a></p>
+  </body>
+</html>

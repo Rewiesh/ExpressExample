@@ -1,0 +1,27 @@
+/* ============================================================
+   Statisch CSS bestand — geserveerd via express.static('public')
+   Browser kan dit laden via: /style.css
+   ============================================================ */
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+h1 {
+    color: #2c3e50;
+}
+
+a {
+    color: #3498db;
+}
+
+code {
+    background: #f4f4f4;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
